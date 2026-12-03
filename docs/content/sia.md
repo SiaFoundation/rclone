@@ -15,6 +15,17 @@ Siacoins and Wallet, Blockchain and Consensus, Renting and Hosting, and so on.
 If you are new to it, you'd better first familiarize yourself using their
 excellent [support documentation](https://support.sia.tech/).
 
+This backend talks to `siad`, the original Sia daemon. The
+[siad repository](https://github.com/SiaFoundation/siad) is archived and the
+daemon is no longer maintained. It cannot follow the Sia network, which
+activated a hardfork in June 2025 that `siad` was never updated for, so this
+backend can no longer reach a working node.
+
+It is **deprecated** and may be removed at some point. The Sia Foundation
+ships [s3d](https://github.com/SiaFoundation/s3d), an S3 gateway to the current
+network, so new installations should use the S3 backend instead. See
+[Sia Storage](/s3/#siastorage) on the S3 page for how to set that up.
+
 ## Introduction
 
 Before you can use rclone with Sia, you will need to have a running copy of
