@@ -4,3 +4,4 @@ endpoint:
   http://127.0.0.1:8000: s3d running on the local machine
 quirks:
   force_path_style: true
+  copy_cutoff: 9223372036854775807
