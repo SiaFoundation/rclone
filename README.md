@@ -131,6 +131,7 @@ directories to and from different cloud storage providers.
 - Servercore Object Storage [:page_facing_up:](https://rclone.org/s3/#servercore)
 - SFTP [:page_facing_up:](https://rclone.org/sftp/)
 - Shade [:page_facing_up:](https://rclone.org/shade/)
+- Sia Storage [:page_facing_up:](https://rclone.org/s3/#siastorage)
 - Siimply by Leviia [:page_facing_up:](https://rclone.org/webdav/#leviia-next-and-siimply)
 - SMB / CIFS [:page_facing_up:](https://rclone.org/smb/)
 - Spectra Logic [:page_facing_up:](https://rclone.org/s3/#spectralogic)
